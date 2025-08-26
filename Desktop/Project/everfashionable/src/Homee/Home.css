@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding:0;
+    font-family: 'Roboto',sans-serif;
+}
+.containers{
+    /* display:flex; */
+    width: 100%;
+    height: 100vh;
+    /* height:auto; */
+    background:url('c:\Users\ACER\OneDrive\Desktop\REACT\Hand(react).jpg') 
+    no-repeat;
+   
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: darken;
+    padding-left: 4%;
+    padding-right: 4%;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 12%;
+    display: flex;
+    align-items: center;
+    color:white;
+}
+.logo{
+    width: 50px;
+    cursor: pointer;
+}
+.menu-icon{
+    width:30px;
+    cursor: pointer;
+    margin-left: 40px; 
+    /* space between (home about ) and the menu-icon */
+
+    
+}
+nav{
+    flex: 1;
+    text-align:right;
+}
+nav ul li{
+    list-style: none;
+    /* remove dots  */
+    display: inline-block;
+/* inline-> elements are in the same line no use of provide height and width because it follows some wid,height */
+/* block->elemnts are consider as a same block */
+margin-left: 60px;
+  /* makes a space on leftside of each elements */
+}
+nav ul li a{
+    text-decoration:none;
+    /* remove underline */
+    color:white;
+    font-size: 13px;
+}
+.row{
+    /* color:white; */
+   display: 0;
+   height:88%;
+   align-items:center;
+}
+.col{
+    flex-basis: 50%;
+   
+}
+.col1{
+    display: flex;
+
+    
+}
+.col2{
+    display: flex;
+}
+.amp{
+    color:white;
+    font-size: 80px;
+}
+/* paragragh */
+.home{
+    color:white;
+    font-size: 11px;
+    line-height: 15px;
+    /* length of the line */
+}
+.menubar{
+    width:50px;
+    border-radius: 20px;
+    border:0;
+    margin-left: 30px;
+    cursor: pointer;
+}
+.homebutton{
+    width: 180px;
+    color: #000;
+    font-size: 12px;
+    padding: 12px 0;
+    background: white;
+    border: 0;
+    border-radius:  20px;
+    outline: none;
+    margin-top: 30px;
+    /* get a space between upper comp */
+}
+.card{
+    width: 200px;
+    height: 230px;
+    display: inline-block;
+    border-radius:  10px;
+    padding: 15px 25px;
+    box-sizing: border-box;
+    /* line-height: normal; */
+    cursor: pointer;
+    margin: 10px 15px;
+    background: url('c:\Users\ACER\Downloads\david-knudsen-4s-D0CAI6UQ-unsplash.jpg');
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.5s;
+}
+.card1{
+    background: url('https://cdn.create.vista.com/api/media/small/33321753/stock-photo-wheelchair-isolated-on-white-background')no-repeat;
+    background-position: center;
+    background-size: cover;
+    color:black;
+    text-align: center;
+    font-size: 20px;
+}
+ .card2{
+    background: url('https://media.istockphoto.com/id/1472972348/photo/young-adult-male-gestures-while-speaking-with-his-mental-health-therapist.jpg?s=612x612&w=0&k=20&c=qo35puGPS28MRMTmY1wnzxYdPUIsjf3HdAeNda2h86c=')no-repeat;
+    background-position: center;
+    background-size: cover;
+    color:black;
+    font-size: 20px;
+    
+} 
+
+.card:hover{
+    transform: translateY(-10px);
+}
